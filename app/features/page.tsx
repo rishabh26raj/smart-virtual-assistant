@@ -1,0 +1,192 @@
+'use client'
+
+import Link from 'next/link'
+import { Users, Zap, Shield, ArrowLeft, CheckCircle } from 'lucide-react'
+
+export default function FeaturesPage() {
+  return (
+    <div className="min-h-screen gradient-bg">
+      {/* Navigation */}
+      <nav className="bg-white/80 backdrop-blur-md border-b border-gray-200 sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-between items-center h-16">
+            <div className="flex items-center">
+              <Link href="/" className="flex items-center">
+                <ArrowLeft className="h-5 w-5 text-gray-600 mr-2" />
+                <h1 className="text-2xl font-bold text-primary-600">
+                  Smart Assistant
+                </h1>
+              </Link>
+            </div>
+            <div className="hidden md:block">
+              <div className="ml-10 flex items-baseline space-x-4">
+                <Link href="/" className="text-gray-700 hover:text-primary-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">
+                  Home
+                </Link>
+                <Link href="/login" className="text-gray-700 hover:text-primary-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">
+                  Login
+                </Link>
+                <Link href="/signup" className="btn-primary">
+                  Get Started
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto text-center">
+          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+            Powerful Features for
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-600">
+              {' '}Modern Workplaces
+            </span>
+          </h1>
+          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+            Discover how our Smart Virtual Personal Assistant transforms your daily workflow 
+            with intelligent automation and seamless integration.
+          </p>
+        </div>
+      </section>
+
+      {/* Features Grid */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="card text-center group hover:shadow-xl transition-shadow duration-300">
+              <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-200 transition-colors">
+                <Users className="h-8 w-8 text-primary-600" />
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                Instant HR Support
+              </h3>
+              <p className="text-gray-600 mb-6">
+                Access leave balances, salary details, and company policies instantly. 
+                Get answers to HR queries without waiting.
+              </p>
+              <ul className="text-left space-y-2">
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Real-time leave balance tracking
+                </li>
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Salary details and payslips
+                </li>
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Company policy access
+                </li>
+              </ul>
+            </div>
+
+            <div className="card text-center group hover:shadow-xl transition-shadow duration-300">
+              <div className="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-secondary-200 transition-colors">
+                <Zap className="h-8 w-8 text-secondary-600" />
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                Productivity Enhancement
+              </h3>
+              <p className="text-gray-600 mb-6">
+                Streamline your workflow with smart meeting scheduling, 
+                task reminders, and note-taking capabilities.
+              </p>
+              <ul className="text-left space-y-2">
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Smart meeting scheduler
+                </li>
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Task and reminder management
+                </li>
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Meeting notes and summaries
+                </li>
+              </ul>
+            </div>
+
+            <div className="card text-center group hover:shadow-xl transition-shadow duration-300">
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-green-200 transition-colors">
+                <Shield className="h-8 w-8 text-green-600" />
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                Secure Access
+              </h3>
+              <p className="text-gray-600 mb-6">
+                Role-based access control ensures sensitive information 
+                is protected while maintaining easy access for authorized users.
+              </p>
+              <ul className="text-left space-y-2">
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Role-based permissions
+                </li>
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Secure document access
+                </li>
+                <li className="flex items-center text-sm text-gray-600">
+                  <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
+                  Confidential data protection
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-primary-600 to-secondary-600">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+            Ready to Experience These Features?
+          </h2>
+          <p className="text-xl text-primary-100 mb-8">
+            Join Aravin Consultancy and unlock the power of intelligent workplace automation
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link href="/signup" className="bg-white text-primary-600 hover:bg-gray-100 font-medium py-4 px-8 rounded-lg text-lg transition-colors">
+              Start Your Free Trial
+            </Link>
+            <Link href="/login" className="border-2 border-white text-white hover:bg-white hover:text-primary-600 font-medium py-4 px-8 rounded-lg text-lg transition-all">
+              Sign In
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center">
+            <h3 className="text-2xl font-bold mb-4">Smart Virtual Personal Assistant</h3>
+            <p className="text-gray-400 mb-6">Aravin Consultancy - Transforming the Future of Work</p>
+            <div className="flex justify-center space-x-6">
+              <Link href="/" className="text-gray-400 hover:text-white transition-colors">
+                Home
+              </Link>
+              <Link href="/features" className="text-gray-400 hover:text-white transition-colors">
+                Features
+              </Link>
+              <Link href="/login" className="text-gray-400 hover:text-white transition-colors">
+                Login
+              </Link>
+              <Link href="/signup" className="text-gray-400 hover:text-white transition-colors">
+                Sign Up
+              </Link>
+            </div>
+            <div className="mt-8 pt-8 border-t border-gray-800">
+              <p className="text-gray-400 text-sm">
+                © 2024 Aravin Consultancy. All rights reserved.
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
